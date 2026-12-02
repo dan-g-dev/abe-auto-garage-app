@@ -13,6 +13,7 @@ const corsOptions = {
   credentials: true,
   optionSuccessStatus: 200,
 };
+
 //Create a variable to hold our port number
 const port = process.env.PORT;
 // Import the router
