@@ -1,6 +1,7 @@
 // Import the query function from the db.config file
 const conn = require("../config/db.config");
 
+
 // Import bcrypt for password hashing
 const bcrypt = require("bcrypt");
 
