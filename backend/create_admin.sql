@@ -7,6 +7,7 @@
 INSERT INTO employee (employee_email, active_employee, added_date)
 VALUES ('admin@admin.com', 1, CURRENT_TIMESTAMP);
 
+
 INSERT INTO employee_info (employee_id, employee_first_name, employee_last_name, employee_phone)
 VALUES (LAST_INSERT_ID(), 'Admin', 'Admin', '555-555-5555');
 
