@@ -6,7 +6,6 @@ async function createCustomer(req, res, next) {
   const customerExists = await customerService.checkIfCustomerExists(
     req.body.customer_email
   );
-
   // If the customer already exists in the database, return a 400 Bad Request response with an appropriate error message
   if (customerExists) {
     res
