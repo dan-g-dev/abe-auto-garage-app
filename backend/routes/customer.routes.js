@@ -7,6 +7,7 @@ const authMiddleware = require("../middlewares/auth.middleware");
 //Import the customer controller
 const customerController = require("../controllers/customer.controller");
 
+
 //create the route to handle the add customer request post
 router.post(
   "/api/customer",
