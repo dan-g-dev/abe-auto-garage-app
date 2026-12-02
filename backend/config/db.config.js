@@ -8,6 +8,7 @@ const dbConfig = {
   host: process.env.DB_HOST,
   database: process.env.DB_NAME,
 };
+
 //create a connection pool
 const pool = mysql.createPool(dbConfig);
 // Prepare a function that will execute SQL queries asynchronously
